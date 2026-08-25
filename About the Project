@@ -1,5 +1,3 @@
-# Laporan Proyek Machine Learning - Faqihuddin Al-Ghiffary
-
 ## Project Overview
 
 Proyek yang penulis angkat adalah sistem rekomendasi film berbasis Content-based Filtering pada Netflix. Adapun latar belakang dari pemilihan topik ini adalah pada zaman yang dimana semua serba mudah seperti sekarang, tentu banyak orang ingin dapat menyelesaikan atau mendapatkan sesuatu secara instan, salah satu contohnya adalah konsumsi konten misalnya menonton televisi. Jika pengguna sedang membuka televisi kemudian membuka platform tayangan movie seperti Netflix kemudian mendapatkan jenis film yang tidak penguna tersebut sukai tentu pengguna akan sangat kesulitan mencari 1 film yang ingin ditonton dari ratusan bahkan ribuan film pada platform tersebut yang ujung-ujungnya pengguna cepat kesal dan lebih parahnya berhenti berlangganan. Hal ini tentu akan berdampak merugikan kepada perusahaan besar seperti Netflix jika sampai mereka banyak kehilangan pelanggan. Skenario terburuknya adalah pengguna beralih ke platform yang lebih memudahkan mereka mencari apa yang mereka inginkan.
